@@ -6,6 +6,9 @@ This is the website for the GitHub repositories for hosting software and data as
 
 #### PUBLISHED IN [ARTICLES IN ADVANCE (AIA)](https://pubsonline.informs.org/authorportal/articles-in-advance)
 
+* [Branch-Price-and-Cut for the Workforce Scheduling and Routing Problem with Delivery and Pickup at Dispatch Points](https://doi.org/10.1287/ijoc.2024.1060) by Haocheng Zhuang, Hu Qin, Jiliu Li, and Rui Zhang has associated [software/data](https://github.com/INFORMSJoC/2024.1060).
+* [Efficient and Flexible LLMs-Generated Content Detection](https://doi.org/10.1287/ijoc.2024.0877) by Wan Tian, Zhongfeng Qin, and Yijie Peng has associated [software/data](https://github.com/INFORMSJoC/2024.0877).
+* [Alternating Direction Method of Multipliers-Based Distributed Optimal Power Flow with Fixed- and Finite-Time Update Rules](https://doi.org/10.1287/ijoc.2025.1563) by Milad Hasanzadeh and Amin Kargarian has associated [software/data](https://github.com/INFORMSJoC/2025.1563).
 * [Robust Meta-Graph Learning: Exploring Multilevel Feature Interrelationships to Enhance Multimodal Time Series Prediction](https://doi.org/10.1287/ijoc.2024.0933) by Zongxi Liu, Gang Chen, Shuaiyong Xiao, and Huimin Zhao has associated [software/data](https://github.com/INFORMSJoC/2024.0933).
 * [Exact Algorithms for Two-Dimensional Knapsack Problems: A Unified Framework with New Benchmark Results](https://doi.org/10.1287/ijoc.2025.1423) by Sunkanghong Wang, Roberto Baldacci, Fabio Furini, Lijun Wei, and Qiang Liu has associated [software/data](https://github.com/INFORMSJoC/2025.1423).
 * [Scalable Multi-Stage Stochastic Optimization for Freight Procurement in Transportation-Inventory Systems](https://doi.org/10.1287/ijoc.2025.1141) by Lingxiao Wu, Wenxuan Shan, Yossiri Adulyasak, and Jean-François Cordeau has associated [software/data](https://github.com/INFORMSJoC/2025.1141).
